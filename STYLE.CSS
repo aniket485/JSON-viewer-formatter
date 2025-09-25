@@ -1,0 +1,97 @@
+ body {
+    font-family: monospace, monospace;
+    margin: 0;
+    padding: 0;
+    background: #282c34;
+    color: #abb2bf;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+
+header {
+    background: #21252b;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #61dafb;
+  }
+
+ #container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+  }
+
+ textarea {
+    width: 50%;
+    height: 100%;
+    background: #1e222a;
+    border: none;
+    color: #abb2bf;
+    padding: 1rem;
+    font-size: 1rem;
+    resize: none;
+    outline: none;
+  }
+
+.buttons {
+  margin: 10px 0;
+}
+
+ button {
+    background: #61dafb;
+    border: none;
+    color: #282c34;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+button:hover {
+  background: #45a049;
+}
+
+#viewer {
+    width: 50%;
+    height: 100%;
+    overflow: auto;
+    background: #1e222a;
+    padding: 1rem;
+    border-left: 1px solid #3a3f4b;
+  }
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+  .json-null {
+    color: #c678dd;
+  }
+  .collapsible {
+    cursor: pointer;
+    user-select: none;
+  }
+  .collapsible::before {
+    content: "▶";
+    display: inline-block;
+    margin-right: 6px;
+    transform-origin: center;
+    transition: transform 0.2s ease;
+  }
+  .collapsible.expanded::before {
+    transform: rotate(90deg);
+  }
+  .nested {
+    margin-left: 1.5rem;
+    display: none;
+  }
+  .nested.expanded {
+    display: block;
+  }
+
+
